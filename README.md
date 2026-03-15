@@ -79,4 +79,4 @@ src/
 
 ## Live Demo
 
-[https://hungryhub.vercel.app](https://hungryhub.vercel.app)
+[https://hungryhub-delta.vercel.app](https://hungryhub-delta.vercel.app)
