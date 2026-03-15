@@ -1,36 +1,82 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# HungryHub
+
+A marketing landing page for a food delivery service, built with Next.js 15, TypeScript, and Tailwind CSS v4.
+
+## Tech Stack
+
+- **Framework:** Next.js 15 (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS v4
+- **Animation:** Framer Motion
+- **Icons:** Lucide React
+- **Testing:** Vitest + React Testing Library
+- **Package Manager:** Bun
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- [Bun](https://bun.sh/) (v1.0+)
+
+### Installation
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
+bun install
+```
+
+### Development
+
+```bash
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+bun run build
+```
 
-## Learn More
+### Run Tests
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+bunx vitest run
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+src/
+  app/
+    layout.tsx          # Root layout with metadata
+    page.tsx            # Landing page
+    globals.css         # Tailwind imports
+  components/
+    Navbar.tsx           # Responsive navbar with scroll detection
+    Hero.tsx             # Animated hero section with CTA
+    Features.tsx         # Staggered feature highlights
+    MenuSection.tsx      # Animated featured menu items
+    TestimonialSection.tsx # Animated customer testimonials
+    Locations.tsx        # Staggered restaurant locations
+    CTASection.tsx       # Animated newsletter signup
+    Footer.tsx           # Staggered footer columns
+    motion/
+      FadeIn.tsx         # Reusable scroll-triggered fade-in wrapper
+      StaggerChildren.tsx # Reusable stagger animation wrapper
+  data/
+    menu.ts              # Menu item data and types
+    testimonials.ts      # Testimonial data and types
+    features.ts          # Feature data and types
+    locations.ts         # Location data and types
+  __tests__/
+    Navbar.test.tsx
+    Features.test.tsx
+    MenuSection.test.tsx
+    CTASection.test.tsx
+    Locations.test.tsx
+```
 
-## Deploy on Vercel
+## Live Demo
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+[https://hungryhub.vercel.app](https://hungryhub.vercel.app)
